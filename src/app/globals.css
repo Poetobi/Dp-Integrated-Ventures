@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-cairo), var(--font-jakarta), ui-sans-serif, sans-serif;
+
+  /* Shades of Green Brand Palette */
+  --color-pine-950: #061811;
+  --color-pine-900: #0b261b;
+  --color-pine-800: #133929;
+  --color-pine-700: #1b4d37;
+
+  --color-emerald-brand: #0f6e3d;
+  --color-emerald-rich: #168049;
+  --color-emerald-bright: #1e9657;
+
+  --color-lime-brand: #7ac142;
+  --color-lime-soft: #96d164;
+
+  --color-sage-50: #f4faf6;
+  --color-sage-100: #e7f3ec;
+  --color-sage-200: #cfe6d8;
+  --color-sage-300: #a8d1b9;
+  --color-sage-600: #426150;
+  --color-sage-800: #1e3529;
+  --color-sage-950: #0d1f16;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f4faf6;
+    color: #0d1f16;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4faf6;
+    color: #0d1f16;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
